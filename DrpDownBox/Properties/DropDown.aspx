@@ -12,9 +12,11 @@
             <asp:DropDownList ID="Country" runat="server" AutoPostBack="true" OnSelectedIndexChanged="Country_SelectedIndexChanged">
                
             </asp:DropDownList>
-            <asp:DropDownList ID="State" runat="server" AutoPostBack="true">
+            <asp:DropDownList ID="State" runat="server" AutoPostBack="true" OnSelectedIndexChanged="State_SelectedIndexChanged">
             </asp:DropDownList>
-            <asp:Label ID="SelectedCountryndState" runat="server" Text=""></asp:Label>
+            <asp:DropDownList ID="Cities" runat="server" AutoPostBack="true" OnSelectedIndexChanged="Cities_SelectedIndexChanged">
+            </asp:DropDownList>
+            <asp:Label ID="SelectedCountryndStateCity" runat="server" Text=""></asp:Label>
             
         </div>
     </form>

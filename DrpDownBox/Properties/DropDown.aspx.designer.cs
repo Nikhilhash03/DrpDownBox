@@ -42,12 +42,21 @@ namespace DrpDownBox.Properties
         protected global::System.Web.UI.WebControls.DropDownList State;
 
         /// <summary>
-        /// SelectedCountryndState control.
+        /// Cities control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Label SelectedCountryndState;
+        protected global::System.Web.UI.WebControls.DropDownList Cities;
+
+        /// <summary>
+        /// SelectedCountryndStateCity control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Label SelectedCountryndStateCity;
     }
 }
